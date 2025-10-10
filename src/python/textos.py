@@ -42,7 +42,7 @@ class Falas():
         'Tem um gosto meio roxo',
         'TU TA AQUI DE NOVO MENÓ',
         'YODÃO! MATA O KHAZIX PELO MENOS YODA!',
-        'DOINB RYZE HACK？英雄联盟 400 CS 24 MIN DOINB RYZE HACK？英雄联盟 400 CS 24 MIN',
+        'DOINB RYZE HACK?英雄联盟 400 CS 24 MIN DOINB RYZE HACK?英雄联盟 400 CS 24 MIN',
         'É o guiven que bizarro'
     ]
 
@@ -120,7 +120,8 @@ class Falas():
         'relaxa que eu sou o terror dos springtraps!',
         'VO PRO SAVE',
         'VO DE BUILD LATE GAME',
-        ':/'
+        ':/',
+        'Pega essa burla!'
     ]
 
     HENRIQUE = [
@@ -137,12 +138,13 @@ class Falas():
         'games hoje?',
         'tomei gap da gata, mb',
         'to cozinhando uma build guys, rlx',
-        'TEM ANGULO PRA NASUS SUP AQUI TA!'
+        'TEM ANGULO PRA NASUS SUP AQUI TA!',
+        '9 drag?'
     ]
 
     # ETC
     SOUZA_SOUL = [
-        'BARBECUE AND CHILI😋 toda vez que eu🙋‍♂️ engancho😈🗡um survivor🙄 eu vejo👀 quem está a pelo menos 40 metros🧐de mim por 4 segundos🤓 e ganho 25% de stack😜 a cada survivor diferente🤘😒 que engancho🧛‍♂️🩸com o total de 100%😌🤑então eu consigo o dobro de bloodpoints😎🔝 e uma vantagem muito boa na gameplay😏',
+        'BARBECUE AND CHILI😋 toda vez que eu🙋 engancho😈🗡um survivor🙄 eu vejo👀 quem está a pelo menos 40 metros🧐de mim por 4 segundos🤓 e ganho 25% de stack😜 a cada survivor diferente🤘😒 que engancho🧛‍♂️🩸com o total de 100%😌🤑então eu consigo o dobro de bloodpoints😎🔝 e uma vantagem muito boa na gameplay😏',
         'Ok bora lá... bora lá!',
         'MEIBE TUMOROU NOTUDEI',
         'PIUUUU!',
@@ -172,5 +174,23 @@ class Falas():
         'https://www.youtube.com/watch?v=MGbIkcixuvw',
         'https://www.youtube.com/watch?v=hprBD1onx54',
         'https://www.youtube.com/watch?v=rl99J32q28k',
-        'https://www.youtube.com/watch?v=hkmCNB8QwDQ'
+        'https://www.youtube.com/watch?v=hkmCNB8QwDQ',
+        'https://www.youtube.com/watch?v=tay4F1zMaEA',
+        'https://www.youtube.com/watch?v=jbGONcFdRSs',
+        'https://www.youtube.com/watch?v=lGRuzKzepF0',
+        'https://www.youtube.com/watch?v=Yj3MQ5AQwSY',
+        'https://www.youtube.com/watch?v=fYlNbAWSwCQ',
+        'https://www.youtube.com/watch?v=305RokBF8uI',
+        'https://www.youtube.com/watch?v=_VCwPmYySDk',
+        'https://www.youtube.com/watch?v=6f5qncSWw94',
+        'https://www.youtube.com/watch?v=iUJ_-H-0DPs',
+        'https://www.youtube.com/watch?v=st3nbrfJyOM',
+        'https://www.youtube.com/watch?v=I8qy3H0soME',
+        'https://www.youtube.com/watch?v=D8LAQNDFnek',
+        'https://www.youtube.com/watch?v=okLtvNgHEM8',
+        'https://www.youtube.com/watch?v=H7AQQ9vgysQ',
+        'https://www.youtube.com/watch?v=4XctQPop4hQ',
+        'https://www.youtube.com/watch?v=5mXEw3gWqIk',
+        'https://www.youtube.com/watch?v=xyDMDXca1HM',
+        'https://www.youtube.com/watch?v=g0nT9PQpccI'
     ]
