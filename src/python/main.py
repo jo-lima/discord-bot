@@ -8,6 +8,7 @@ import random
 import time
 
 # Etc
+import db
 import textos
 
 # Setup token e log
@@ -116,5 +117,56 @@ async def roletarussa(ctx):
         await ctx.send(f'morreu dog mau XD 💥')
     else:
         await ctx.send(f'ta safe dog ufa 🗣️')
+
+@bot.command()
+async def builddbd(ctx, *, msg):
+    msg = msg.lower()
+
+    # Possíveis nomes para as roles
+    nomes_survivor = ['surv', 'survivor', 's', 'sobrevivente']
+    nomes_killer   = ['killer', 'k', 'assasino', 'a']
+
+    # Retornando erro em role inexistent
+    if msg.strip() not in [*nomes_survivor, *nomes_killer]:
+        await ctx.send('a build tem que ser de killer ou survivor dog....')
+        return
+
+    # Selecionando role correta
+    if msg.strip() in nomes_survivor:
+        path  = 'survivor'
+        perks = db.DeadByDaylight.PERKS['survivor']
+
+    else:
+        path  = 'killer'
+        perks = db.DeadByDaylight.PERKS['killer']
+
+    # Selecionando perks
+    tamanho_maximo  = len(perks)
+    numeros_gerados = []
+
+    while len(numeros_gerados) != 4:
+        numero_aleatorio = random.randint(1, tamanho_maximo - 1)
+
+        if numero_aleatorio not in numeros_gerados:
+            numeros_gerados.append(numero_aleatorio)
+
+    # Exibindo nome e imagem
+    await ctx.send('olá amigo debedeber, essa é sua build agora:')
+
+    for i in range(4):
+        perk = perks[numeros_gerados[i]]
+
+        await ctx.send(f'perk {i + 1}: {perk['name']}')
+
+        if perk['name'] == 'Barbecue & Chilli':
+            await ctx.send('SUA BUILD TEM BARBECUE E CHILE!!!!!')
+
+            for i in range(random.randint(1,6)):
+                await ctx.send(random.choice(textos.Falas.SOUZA_SOUL))
+
+        await ctx.send(file=discord.File(f'src/images/{path}-perks/{perk['name']}.png'))
+
+    await ctx.send('boas partidas....')
+    await ctx.send(random.choice(textos.Falas.SOUZA_SOUL))
 
 bot.run(token, log_handler=handler, log_level=logging.DEBUG)
