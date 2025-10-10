@@ -29,10 +29,10 @@ bot.comandos = ''
 
 # Eventos
 @bot.event
-async def on_ready():
-    print(f'O pai, {bot.user.name}, tá on!')
+async def on_ready():   
     for command in bot.commands:
         bot.comandos += f'- {command} - {command.brief}\n'
+    print(f'O pai, {bot.user.name}, tá on!')
 
 @bot.event
 async def on_member_join(member):
@@ -46,7 +46,7 @@ async def on_message(message):
     elif message.author.id == bot.dementado:
         await channel.send(f'{message.author.name} está sendo dementado!')
         for i in range(15):
-            await message.author.send(f'HAHAHAHAHAH {message.author.name} EU VOU TE DEMENTAR!!!!! HAHAHAHAHAHHAHAHAHAHAHAH \n {textos.Ascii.PINTO} \n')
+            await message.author.send(f'HAHAHAHAHAH {message.author.name}, você adora um bom: \n {textos.Ascii.PINTO} \n')
         
     await bot.process_commands(message)
 
@@ -68,8 +68,10 @@ async def pintogames(ctx):
     brief="Manda foto do cachorro chupetão",
     description="Comando que envia a imagem do cachorro chupetão no canal que for chamado"
 )
-async def chupetao(ctx):
-    await ctx.send(file=discord.File('src/images/cachorro-chupetao.jpg'))
+async def chupetao(ctx, *, msg):
+    if int(msg) > 10: msg = 10
+    for i in range(int(msg)-1):
+        await ctx.send(file=discord.File('src/images/cachorro-chupetao.jpg'))
 
 @bot.command(
     brief="GGMARLON",
@@ -191,5 +193,30 @@ async def dementar(ctx, member: discord.Member):
 )
 async def comandos(ctx):
     await ctx.send(bot.comandos)
+    
+@bot.command()
+async def roletarussa2(ctx, *, msg):
+    tambor = [0,0,0,0,0,0]
+    for i in range(int(msg)):
+        tambor[i] = 1
+        await ctx.send(f'carrengando...')
+    camara = random.randint(0,5)
+    
+    if tambor[camara] != 0:
+        await ctx.send(f'{ctx.author.mention} foi baleado(a)')
+    else:
+        await ctx.send(f'{ctx.author.mention} se safou dessa, tente mais uma vez!')
+        
+@bot.command()
+async def dementarrandom(ctx, users: commands.Greedy[discord.Member]):
+    ids = []
+    for user in users:
+        ids.append(user.id)
+    if len(ids) < 2:
+        await ctx.send(f'{ctx.author.mention} você está tentando me burlar...')
+        bot.dementado = ctx.author.id
+    else:
+        bot.dementado = ids[random.randint(0,len(ids)-1)]
+        await ctx.send('Um de vocês será dementado, e só há uma maneira de descobrir \n Mande uma mensagem, eu sei que você quer...')
 
 bot.run(token, log_handler=handler, log_level=logging.DEBUG)
