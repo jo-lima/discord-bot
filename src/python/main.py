@@ -5,6 +5,7 @@ import logging
 from   dotenv import load_dotenv
 import os
 import random
+import time
 
 # Etc
 import textos
@@ -106,5 +107,14 @@ async def garen(ctx):
 @bot.command()
 async def menessuecos(ctx):
     await ctx.send(f'[mene sueco]({random.choice(textos.Falas.MENES_SUECOS)})')
+
+@bot.command()
+async def roletarussa(ctx):
+    numero = random.randint(1, 6)
+
+    if numero == 1:
+        await ctx.send(f'morreu dog mau XD 💥')
+    else:
+        await ctx.send(f'ta safe dog ufa 🗣️')
 
 bot.run(token, log_handler=handler, log_level=logging.DEBUG)
