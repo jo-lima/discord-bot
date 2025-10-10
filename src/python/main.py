@@ -72,7 +72,7 @@ async def pintogames(ctx):
 )
 async def chupetao(ctx, *, msg):
     if int(msg) > 10: msg = 10
-    for i in range(int(msg)-1):
+    for i in range(int(msg)):
         await ctx.send(file=discord.File('src/images/cachorro-chupetao.jpg'))
 
 @bot.command(
@@ -195,8 +195,11 @@ async def dementar(ctx, member: discord.Member):
 )
 async def comandos(ctx):
     await ctx.send(bot.comandos)
-
-@bot.command()
+    
+@bot.command(
+    brief="Dispara um bala aleatório do tambor contra você",
+    description="Comando que utiliza de parâmetro o número de balas a ser colocadas no tambor, e então escolhe um câmara aleatória e à dispara"
+)
 async def roletarussa2(ctx, *, msg):
     tambor = [0,0,0,0,0,0]
     for i in range(int(msg)):
@@ -208,8 +211,11 @@ async def roletarussa2(ctx, *, msg):
         await ctx.send(f'{ctx.author.mention} foi baleado(a)')
     else:
         await ctx.send(f'{ctx.author.mention} se safou dessa, tente mais uma vez!')
-
-@bot.command()
+        
+@bot.command(
+    brief="Dementa uma pessoa aleatória entre as mencionadas",
+    description="Comando que utiliza de parâmetro a menção de usuários, então escolhe um aleatório e o define como o dementado da vez. O BOT CLAMA PELA DOR!"
+)
 async def dementarrandom(ctx, users: commands.Greedy[discord.Member]):
     ids = []
     for user in users:
@@ -288,5 +294,12 @@ async def builddbd(ctx, *, msg):
 
     await ctx.send('boas partidas....')
     await ctx.send(random.choice(textos.Falas.SOUZA_SOUL))
+
+@bot.command()
+async def amogus(ctx, member: discord.Member):
+    if member == '':
+        await ctx.send(textos.Ascii.AMOGUS.replace('nome', ctx.author.name))
+    else:
+        await ctx.send(textos.Ascii.AMOGUS.replace('nome', member.name))
 
 bot.run(token, log_handler=handler, log_level=logging.DEBUG)
