@@ -31,7 +31,7 @@ bot.comandos = ''
 
 # Eventos
 @bot.event
-async def on_ready():   
+async def on_ready():
     for command in bot.commands:
         bot.comandos += f'- {command} - {command.brief}\n'
     print(f'O pai, {bot.user.name}, tá on!')
@@ -49,7 +49,7 @@ async def on_message(message):
         await channel.send(f'{message.author.name} está sendo dementado!')
         for i in range(15):
             await message.author.send(f'HAHAHAHAHAH {message.author.name}, você adora um bom: \n {textos.Ascii.PINTO} \n')
-        
+
     await bot.process_commands(message)
 
 @bot.event
@@ -195,7 +195,7 @@ async def dementar(ctx, member: discord.Member):
 )
 async def comandos(ctx):
     await ctx.send(bot.comandos)
-    
+
 @bot.command()
 async def roletarussa2(ctx, *, msg):
     tambor = [0,0,0,0,0,0]
@@ -203,12 +203,12 @@ async def roletarussa2(ctx, *, msg):
         tambor[i] = 1
         await ctx.send(f'carrengando...')
     camara = random.randint(0,5)
-    
+
     if tambor[camara] != 0:
         await ctx.send(f'{ctx.author.mention} foi baleado(a)')
     else:
         await ctx.send(f'{ctx.author.mention} se safou dessa, tente mais uma vez!')
-        
+
 @bot.command()
 async def dementarrandom(ctx, users: commands.Greedy[discord.Member]):
     ids = []
@@ -221,7 +221,10 @@ async def dementarrandom(ctx, users: commands.Greedy[discord.Member]):
         bot.dementado = ids[random.randint(0,len(ids)-1)]
         await ctx.send('Um de vocês será dementado, e só há uma maneira de descobrir \n Mande uma mensagem, eu sei que você quer...')
 
-@bot.command()
+@bot.command(
+    brief="brinca de roleta russa ",
+    description="1 em 6 de morrer dog, cuida...."
+)
 async def roletarussa(ctx):
     numero = random.randint(1, 6)
 
@@ -230,7 +233,10 @@ async def roletarussa(ctx):
     else:
         await ctx.send(f'ta safe dog ufa 🗣️')
 
-@bot.command()
+@bot.command(
+    brief="gera um build foda e roubada no dbd",
+    description="coloca s, surv, sobrevivente ou survivor para build de surv e 'killer', 'k', 'assasino' ou 'a' pra build de killer"
+)
 async def builddbd(ctx, *, msg):
     msg = msg.lower()
 
@@ -276,7 +282,9 @@ async def builddbd(ctx, *, msg):
             for i in range(random.randint(1,6)):
                 await ctx.send(random.choice(textos.Falas.SOUZA_SOUL))
 
-        await ctx.send(file=discord.File(f'src/images/{path}-perks/{perk['name']}.png'))
+        path_name = perk['name'].lower().replace(':', '').replace("'", '').replace(' ', '-')
+
+        await ctx.send(file=discord.File(f'src/images/{path}-perks/{path_name}.png'))
 
     await ctx.send('boas partidas....')
     await ctx.send(random.choice(textos.Falas.SOUZA_SOUL))
