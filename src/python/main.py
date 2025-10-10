@@ -41,7 +41,7 @@ async def on_message(message):
 # Comandos
 @bot.command()
 async def pintogames(ctx):
-    await ctx.send(f'{ctx.author.mention} adora muito um grande \n {Ascii.PINTO}')
+    await ctx.send(f'{ctx.author.mention} adora muito um grande \n {textos.Ascii.PINTO}')
 
 @bot.command()
 async def chupetao(ctx):
