@@ -53,6 +53,57 @@ class Falas():
         'VAI FARMAR MTA AURA'
     ]
 
+    GAREN = [
+        'Meu coração e minha espada sempre por Demacia',
+        'O medo é o primeiro de muitos inimigos.',
+        'Venha, você encontrará honra na morte',
+        "Não tenha medo, eu estou indo.", 
+        "Este mundo precisa de esperança.",
+        "Eu trago justiça.",
+        "Demacia marcha como uma só.",
+        "Para proteger nossa terra.",
+        "Seja ousado; seja justo!",
+        "Para Demacia.",
+        "Mantenha a fé em si mesmo."
+        "Lutamos por aqueles que não podem.",
+        "Em nome do Rei.",
+        "Nunca se esqueça do motivo pelo qual lutamos!",
+        "Siga em frente!",
+        "Nossa coragem nunca deve vacilar.",
+        "Estou pronto.",
+        "Nossas ações moldam o futuro.",
+        "Venha, você encontrará honra na morte.",
+        "A glória de Demacia nunca desaparecerá.",
+        "Não importa o seu número, eu não vou desistir.",
+        "Estenda a mão de Noxus, puxe um toco.",
+        "Darius, você é um açougueiro, não um general.",
+        "Ei, olha, eu estou segurando o mundo!",
+        "Eu poderia fazer isso por horas. Sério.",
+        "Tenho muito peso nos ombros!",
+        "Darius, morra de inveja.",
+        "Demacia...",
+        "Sete mil e dois... ah, eu não vi você aí.",
+        "Lute contra a infâmia.",
+        "Nós somos a vanguarda.",
+        "Os canalhas vão pagar!",
+        "O que fazemos é certo !",
+        "Flagelo vil.",
+        "Mostre a eles a força de Demacia!",
+        "Eu lutarei enquanto estiver de pé!",
+        "Vilões malditos.",
+        "A vitória espera!",
+        "Justiça, pela lei ou pela espada.",
+        "Eu liderarei o ataque.","Cobrar!",
+        "Avançar!",
+        "Demacia!",
+        "Mantenha-se firme!",
+        "Agarrar-se!",
+        "Quebrem as fileiras deles!",
+        "Eu não vou vacilar!",
+        "Justiça!",
+        "Pela causa!"
+    ]
+
     # LIXO ZAP
     LIMALOL = [
         'PEGUEI O PIOR PATHING',
@@ -109,4 +160,17 @@ class Falas():
         'liminha vai pegar o pior dos pathings',
         'PATHING DUVIDOSO HEIN',
         'SLK O HOMEM FEZ O MELHOR PATHING DA HISTÓRIA DO DEBEDÊ'
+    ]
+
+    MENES_SUECOS = [
+        'https://www.youtube.com/watch?v=0NQvPvpqfhI',
+        'https://www.youtube.com/watch?v=H-GvNmTFVZQ',
+        'https://www.youtube.com/watch?v=jc-lDww5Sro',
+        'https://www.youtube.com/watch?v=1j2Edz2WYBM',
+        'https://www.youtube.com/watch?v=y5OyiTDxIMQ',
+        'https://www.youtube.com/watch?v=MSiNH62M3Eg',
+        'https://www.youtube.com/watch?v=MGbIkcixuvw',
+        'https://www.youtube.com/watch?v=hprBD1onx54',
+        'https://www.youtube.com/watch?v=rl99J32q28k',
+        'https://www.youtube.com/watch?v=hkmCNB8QwDQ'
     ]

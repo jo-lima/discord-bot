@@ -45,7 +45,7 @@ async def pintogames(ctx):
 
 @bot.command()
 async def chupetao(ctx):
-    await ctx.send(file=discord.File('images/cachorro-chupetao.jpg'))
+    await ctx.send(file=discord.File('src/images/cachorro-chupetao.jpg'))
 
 @bot.command()
 async def ggmarlon(ctx):
@@ -61,7 +61,7 @@ async def lol(ctx):
 
 @bot.command()
 async def olioemnois(ctx):
-    await ctx.author.send(file=discord.File('images/olioemnois.jpg'))
+    await ctx.author.send(file=discord.File('src/images/olioemnois.jpg'))
 
 @bot.command()
 async def wx(ctx):
@@ -85,7 +85,7 @@ async def cozida(ctx):
 
 @bot.command()
 async def report(ctx, *, msg):
-    await ctx.send(f' Sua denúncia de {msg} foi enviada. Nossa equipe agradece! A partida vai continuar agora')
+    await ctx.send(f'Sua denúncia de {msg} foi enviada. Nossa equipe agradece! A partida vai continuar agora')
 
 @bot.command()
 async def yasuo(ctx):
@@ -95,5 +95,16 @@ async def yasuo(ctx):
 async def pathing(ctx):
     await ctx.send(random.choice(textos.Falas.PATHING))
 
-# Iniciar o bot
+@bot.command()
+async def jeanmago(ctx):
+    await ctx.send(file=discord.File('src/images/jeanmagolol.jpg'))
+
+@bot.command()
+async def garen(ctx):
+    await ctx.send(random.choice(textos.Falas.GAREN))
+
+@bot.command()
+async def menessuecos(ctx):
+    await ctx.send(f'[mene sueco]({random.choice(textos.Falas.MENES_SUECOS)})')
+
 bot.run(token, log_handler=handler, log_level=logging.DEBUG)
