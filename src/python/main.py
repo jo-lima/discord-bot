@@ -49,7 +49,7 @@ async def chupetao(ctx):
 
 @bot.command()
 async def ggmarlon(ctx):
-    await ctx.send(f'NÃO MORRA MAIS NO COMEÇO DE NASUS \n({ctx.author.mention}): gg marion \n(Irelia): quem é marlon poha')
+    await ctx.send(f'NÃO MORRA MAIS NO COMEÇO DE NASUS \n({ctx.author.mention}): gg marlon \n(Irelia): quem é marlon poha')
 
 @bot.command()
 async def souzasoul(ctx):
