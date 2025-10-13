@@ -102,6 +102,8 @@ class Falas():
         'ESPERA EU FECHAR TRÊS ITENS QUE TEM JOGO!',
         'eu dei não, confia que tem game',
         'JOGADOR CARO!🏃🔦'
+        'aigos, to se nn',
+        'legal...'
     ]
 
     NYX = [
@@ -112,7 +114,13 @@ class Falas():
         'tomei gap da gata, mb',
         'to cozinhando uma build guys, rlx',
         'TEM ANGULO PRA NASUS SUP AQUI TA!',
-        '9 drag?'
+        '9 drag?',
+        'VOSIMATA',
+        'mto feio mandar msg pra minha ex guys?',
+        'tomei block no pinterest....',
+        'perai to bolando um tabaquinho',
+        'Aqui foi mb',
+        'OLOCO DOG'
     ]
 
     # ETC
